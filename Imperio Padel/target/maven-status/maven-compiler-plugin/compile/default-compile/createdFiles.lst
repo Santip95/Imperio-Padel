@@ -1,0 +1,9 @@
+com\imperiopadel\dao\InscripcionDAO.class
+com\imperiopadel\dao\TorneoDAO.class
+com\imperiopadel\model\Persona.class
+com\imperiopadel\util\DB.class
+com\imperiopadel\model\Inscripcion.class
+com\imperiopadel\model\Socio.class
+com\imperiopadel\dao\SocioDAO.class
+com\imperiopadel\model\Torneo.class
+com\imperiopadel\App.class
